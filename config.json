@@ -1,0 +1,10 @@
+{
+  "minimumVersion": "1.0",
+  "latestVersion": "1.0",
+  "storeURL": "https://apps.apple.com/app/id0000000000",
+  "updateMessage": "This version of Knight Hop is no longer supported. Update to keep playing – your progress is kept.",
+  "ads": {
+    "enabled": false,
+    "interstitialEveryBoards": 3
+  }
+}
